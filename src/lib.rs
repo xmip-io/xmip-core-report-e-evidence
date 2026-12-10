@@ -15,6 +15,7 @@ use report::regulation::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// The e-Evidence Regulation.
+#[derive(Clone, Copy, Debug)]
 pub struct EEvidence;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[

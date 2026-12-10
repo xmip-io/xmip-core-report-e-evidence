@@ -14,7 +14,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn it_asks_the_four_each_citing_its_own() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(EEvidence));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&EEvidence);
     assert!(probed.title().contains("2023/1543"), "{}", probed.title());
     let rows: Vec<_> = probed.rows().collect();
     assert_eq!(
